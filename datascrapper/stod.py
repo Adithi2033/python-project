@@ -2,6 +2,7 @@ import numpy as np
 # import BeautifulSoup4 as bsoup
 from bs4 import BeautifulSoup
 import requests
+import pandas as pd
 
 def get_text(elem):
     return None if elem is None else elem.text
